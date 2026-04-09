@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+.container-x {
+  padding-left: 3%;
+  padding-right: 3%;
+}
+
+/* @media screen and (max-width: 1800px) {
+  .container-x {
+    padding-left: 10%;
+    padding-right: 10%;
+  }
+}
+
+@media screen and (max-width: 1400px) {
+  .container-x {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .container-x {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+} */
+
+@media screen and (max-width: 500px) {
+  .container-x {
+    padding-left: 1%;
+    padding-right: 1%;
+  }
+}
+
+.scroll-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-show::-webkit-scrollbar {
+  width: 5px;            
+  border-radius: 10px;
+}
+
+.scroll-show::-webkit-scrollbar-thumb {
+  background: #0000ff51;      
+  border-radius: 10px;
+}
+
+.text-shadow {
+  text-shadow:
+    -1px -1px 0 #000,  
+     1px -1px 0 #000,
+    -1px  1px 0 #000,
+     1px  1px 0 #000;
+}
+
